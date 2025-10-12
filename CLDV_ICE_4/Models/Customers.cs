@@ -19,6 +19,8 @@ namespace CLDV_ICE_4.Models
 
         public string postal_code { get; set; }
 
-        public DateTime created_at { get; set; }
+        public DateTime created_at { get; set; } = DateTime.Now;
+
+        public ICollection<Orders>? Orders { get; set; }
     }
 }

@@ -15,9 +15,12 @@ namespace CLDV_ICE_4.Models
 
         public int stock_quantity { get; set; }
 
+        [StringLength(2083)] // max length for a URL
         public string image_url { get; set; }
 
-        public DateTime created_at { get; set; }
-               
+        public DateTime created_at { get; set; } = DateTime.Now;
+
+        public ICollection<Order_Items>? Order_Items { get; set; }
+
     }
 }

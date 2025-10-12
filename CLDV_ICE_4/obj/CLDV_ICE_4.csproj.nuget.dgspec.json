@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\CLDV_ICE_4\\CLDV_ICE_4.csproj": {}
+    "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\CLDV_ICE_4.csproj": {}
   },
   "projects": {
-    "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\CLDV_ICE_4\\CLDV_ICE_4.csproj": {
+    "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\CLDV_ICE_4.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\CLDV_ICE_4\\CLDV_ICE_4.csproj",
+        "projectUniqueName": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\CLDV_ICE_4.csproj",
         "projectName": "CLDV_ICE_4",
-        "projectPath": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\CLDV_ICE_4\\CLDV_ICE_4.csproj",
-        "packagesPath": "C:\\Users\\lab_services_student\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\CLDV_ICE_4\\obj\\",
+        "projectPath": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\CLDV_ICE_4.csproj",
+        "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\lab_services_student\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -88,7 +88,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

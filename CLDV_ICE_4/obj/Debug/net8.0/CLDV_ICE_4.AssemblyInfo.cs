@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CLDV_ICE_4")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5cfec4ef6c1356067fb53f4852859c55f28651b4")]
 [assembly: System.Reflection.AssemblyProductAttribute("CLDV_ICE_4")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CLDV_ICE_4")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

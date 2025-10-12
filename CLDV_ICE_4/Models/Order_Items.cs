@@ -1,4 +1,5 @@
 ﻿using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
 
 namespace CLDV_ICE_4.Models
 {
@@ -7,11 +8,13 @@ namespace CLDV_ICE_4.Models
         [Key]
         public int order_item_id { get; set; }
 
+        [ForeignKey("Orders")]
         public int order_id { get; set; }
 
+        [ForeignKey("Products")]
         public int product_id { get; set; }
 
-        public int qunatity { get; set; }
+        public int quantity { get; set; }
 
         public decimal price_at_purchase { get; set; }
 
