@@ -18,7 +18,7 @@ namespace CLDV_ICE_4.Models
         public string status { get; set; } = "Pending";
 
         [ForeignKey("customer_id")]
-        public Customers Customer { get; set; }
+        public Customers? Customer { get; set; }
 
         public ICollection<Order_Items>? Order_Items { get; set; }
     }

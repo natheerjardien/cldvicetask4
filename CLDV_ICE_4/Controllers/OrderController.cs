@@ -60,6 +60,8 @@ namespace CLDV_ICE_4.Controllers
             if (ModelState.IsValid)
             {
                 orders.order_date = DateTime.Now;
+                // Default to 'Pending' when creating a new order
+                orders.status = "Pending";
                 _context.Add(orders);
                 await _context.SaveChangesAsync();
                 TempData["SuccessMessage"] = "Order created successfully!";

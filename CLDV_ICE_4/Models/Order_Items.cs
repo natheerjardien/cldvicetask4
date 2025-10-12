@@ -18,8 +18,8 @@ namespace CLDV_ICE_4.Models
 
         public decimal price_at_purchase { get; set; }
 
-        public Orders Orders { get; set; }
+        public Orders? Orders { get; set; }
 
-        public Products Products { get; set; }
+        public Products? Products { get; set; }
     }
 }

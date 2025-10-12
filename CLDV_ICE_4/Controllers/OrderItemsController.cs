@@ -59,7 +59,7 @@ namespace CLDV_ICE_4.Controllers
         // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public async Task<IActionResult> Create([Bind("order_item_id,order_id,product_id,quantity,price_at_purchase")] Order_Items order_Items)
+        public async Task<IActionResult> AddItem([Bind("order_item_id,order_id,product_id,quantity,price_at_purchase")] Order_Items order_Items)
         {
             if (ModelState.IsValid)
             {
@@ -70,9 +70,21 @@ namespace CLDV_ICE_4.Controllers
                     order_Items.price_at_purchase = product.price; // shows the products price
                 }
 
-                _context.Add(order_Items);
-                TempData["SuccessMessage"] = "Order item added successfully!";
-                await _context.SaveChangesAsync();
+                // Check if the product has enough quantity for the order
+                if (product.stock_quantity > order_Items.quantity)
+                {
+                    // Reduce the quantity amount in the products table then update it
+                    product.stock_quantity = product.stock_quantity - order_Items.quantity;
+                    _context.Update(product);
+
+                    _context.Add(order_Items);
+                    TempData["SuccessMessage"] = "Order item added successfully!";
+                    await _context.SaveChangesAsync();
+                    return RedirectToAction(nameof(Index));
+                }
+
+
+
                 return RedirectToAction(nameof(Index));
             }
 

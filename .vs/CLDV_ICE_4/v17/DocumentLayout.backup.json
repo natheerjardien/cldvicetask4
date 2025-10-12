@@ -1,133 +1,133 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\",
+  "WorkspaceRootPath": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\user\\onedrive - advtech ltd\\desktop\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\order\\addorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\order\\addorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\user\\onedrive - advtech ltd\\desktop\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\user\\onedrive - advtech ltd\\desktop\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\models\\customers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\models\\customers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\user\\onedrive - advtech ltd\\desktop\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\models\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\models\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\user\\onedrive - advtech ltd\\desktop\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\order\\editorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\order\\editorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\user\\onedrive - advtech ltd\\desktop\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\order\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\order\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\user\\onedrive - advtech ltd\\desktop\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\orderitems\\additem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\orderitems\\additem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\user\\onedrive - advtech ltd\\desktop\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\user\\onedrive - advtech ltd\\desktop\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\controllers\\orderitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\controllers\\orderitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\controllers\\orderitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\user\\onedrive - advtech ltd\\desktop\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\user\\onedrive - advtech ltd\\desktop\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\order\\addorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\order\\addorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\user\\onedrive - advtech ltd\\desktop\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\orderitems\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\orderitems\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\orderitems\\additem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\orderitems\\additem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\user\\onedrive - advtech ltd\\desktop\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\user\\onedrive - advtech ltd\\desktop\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\user\\onedrive - advtech ltd\\desktop\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\models\\order_items.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\models\\order_items.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\user\\onedrive - advtech ltd\\desktop\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\user\\onedrive - advtech ltd\\desktop\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\user\\onedrive - advtech ltd\\desktop\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\user\\onedrive - advtech ltd\\desktop\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\orderitems\\edititem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\orderitems\\edititem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\orderitems\\edititem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\user\\onedrive - advtech ltd\\desktop\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\user\\onedrive - advtech ltd\\desktop\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\orderitems\\deleteitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\orderitems\\deleteitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\user\\onedrive - advtech ltd\\desktop\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\product\\deleteproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\product\\deleteproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\user\\onedrive - advtech ltd\\desktop\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\product\\productdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\product\\productdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\models\\customers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\models\\customers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\user\\onedrive - advtech ltd\\desktop\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\product\\editproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\product\\editproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\orderitems\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\orderitems\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\user\\onedrive - advtech ltd\\desktop\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\product\\addproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\product\\addproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\models\\order_items.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\models\\order_items.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\user\\onedrive - advtech ltd\\desktop\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\order\\deleteorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\order\\deleteorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\models\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\models\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\user\\onedrive - advtech ltd\\desktop\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\orderitems\\itemdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\orderitems\\itemdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\user\\onedrive - advtech ltd\\desktop\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\customer\\deletecustomer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\customer\\deletecustomer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\user\\onedrive - advtech ltd\\desktop\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\customer\\customerdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\customer\\customerdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\customer\\customerdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\user\\onedrive - advtech ltd\\desktop\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\customer\\editcustomer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\customer\\editcustomer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\customer\\editcustomer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\user\\onedrive - advtech ltd\\desktop\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\customer\\addcustomer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\order\\editorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\order\\editorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\customer\\addcustomer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\customer\\addcustomer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\user\\onedrive - advtech ltd\\desktop\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\models\\lemontreecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\customer\\deletecustomer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\customer\\deletecustomer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\orderitems\\deleteitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\orderitems\\deleteitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\orderitems\\itemdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\orderitems\\itemdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\order\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\order\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\order\\deleteorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\order\\deleteorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\product\\addproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\product\\addproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\product\\editproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\product\\editproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\product\\productdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\product\\productdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\product\\deleteproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\product\\deleteproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\models\\lemontreecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\models\\lemontreecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -138,8 +138,16 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 17,
+          "SelectedChildIndex": 29,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
@@ -153,382 +161,356 @@
               "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
-            },
-            {
               "$type": "Document",
               "DocumentIndex": 31,
               "Title": "LemonTreeContext.cs",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Models\\LemonTreeContext.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Models\\LemonTreeContext.cs",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Models\\LemonTreeContext.cs",
-              "ToolTip": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Models\\LemonTreeContext.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Models\\LemonTreeContext.cs",
               "RelativeToolTip": "CLDV_ICE_4\\Models\\LemonTreeContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-08T12:35:25.501Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-08T12:35:25.501Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 10,
               "Title": "Order_Items.cs",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Models\\Order_Items.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Models\\Order_Items.cs",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Models\\Order_Items.cs",
-              "ToolTip": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Models\\Order_Items.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Models\\Order_Items.cs",
               "RelativeToolTip": "CLDV_ICE_4\\Models\\Order_Items.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-08T12:32:11.794Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-08T12:32:11.794Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 11,
               "Title": "Orders.cs",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Models\\Orders.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Models\\Orders.cs",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Models\\Orders.cs",
-              "ToolTip": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Models\\Orders.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Models\\Orders.cs",
               "RelativeToolTip": "CLDV_ICE_4\\Models\\Orders.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-08T12:30:21.671Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-08T12:30:21.671Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 8,
               "Title": "Customers.cs",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Models\\Customers.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Models\\Customers.cs",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Models\\Customers.cs",
-              "ToolTip": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Models\\Customers.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Models\\Customers.cs",
               "RelativeToolTip": "CLDV_ICE_4\\Models\\Customers.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAjAAAAAAAAAA==",
+              "ViewState": "AgIAAA0AAAAAAAAAAIA0wBUAAABAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-08T12:28:05.494Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 27,
               "Title": "Products.cs",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Models\\Products.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Models\\Products.cs",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Models\\Products.cs",
-              "ToolTip": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Models\\Products.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Models\\Products.cs",
               "RelativeToolTip": "CLDV_ICE_4\\Models\\Products.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-08T12:25:19.023Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-08T12:25:19.023Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 16,
               "Title": "AddCustomer.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Customer\\AddCustomer.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Customer\\AddCustomer.cshtml",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Views\\Customer\\AddCustomer.cshtml",
-              "ToolTip": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Customer\\AddCustomer.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Customer\\AddCustomer.cshtml",
               "RelativeToolTip": "CLDV_ICE_4\\Views\\Customer\\AddCustomer.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-12T12:39:42.436Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-12T12:39:42.436Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 14,
               "Title": "EditCustomer.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Customer\\EditCustomer.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Customer\\EditCustomer.cshtml",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Views\\Customer\\EditCustomer.cshtml",
-              "ToolTip": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Customer\\EditCustomer.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Customer\\EditCustomer.cshtml",
               "RelativeToolTip": "CLDV_ICE_4\\Views\\Customer\\EditCustomer.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAAYAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-12T12:40:21.45Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-12T12:40:21.45Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 13,
               "Title": "CustomerDetails.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Customer\\CustomerDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Customer\\CustomerDetails.cshtml",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Views\\Customer\\CustomerDetails.cshtml",
-              "ToolTip": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Customer\\CustomerDetails.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Customer\\CustomerDetails.cshtml",
               "RelativeToolTip": "CLDV_ICE_4\\Views\\Customer\\CustomerDetails.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAYAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-12T12:41:06.069Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-12T12:41:06.069Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 17,
               "Title": "DeleteCustomer.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Customer\\DeleteCustomer.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Customer\\DeleteCustomer.cshtml",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Views\\Customer\\DeleteCustomer.cshtml",
-              "ToolTip": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Customer\\DeleteCustomer.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Customer\\DeleteCustomer.cshtml",
               "RelativeToolTip": "CLDV_ICE_4\\Views\\Customer\\DeleteCustomer.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-12T12:41:39.302Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-12T12:41:39.302Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 3,
               "Title": "AddItem.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\OrderItems\\AddItem.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\OrderItems\\AddItem.cshtml",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Views\\OrderItems\\AddItem.cshtml",
-              "ToolTip": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\OrderItems\\AddItem.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\OrderItems\\AddItem.cshtml",
               "RelativeToolTip": "CLDV_ICE_4\\Views\\OrderItems\\AddItem.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAQAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABoAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-10-12T12:42:11.749Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 4,
               "Title": "EditItem.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\OrderItems\\EditItem.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\OrderItems\\EditItem.cshtml",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Views\\OrderItems\\EditItem.cshtml",
-              "ToolTip": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\OrderItems\\EditItem.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\OrderItems\\EditItem.cshtml",
               "RelativeToolTip": "CLDV_ICE_4\\Views\\OrderItems\\EditItem.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-10-12T12:42:40.251Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 19,
               "Title": "ItemDetails.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\OrderItems\\ItemDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\OrderItems\\ItemDetails.cshtml",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Views\\OrderItems\\ItemDetails.cshtml",
-              "ToolTip": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\OrderItems\\ItemDetails.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\OrderItems\\ItemDetails.cshtml",
               "RelativeToolTip": "CLDV_ICE_4\\Views\\OrderItems\\ItemDetails.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-12T12:43:13.757Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-12T12:43:13.757Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 18,
               "Title": "DeleteItem.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\OrderItems\\DeleteItem.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\OrderItems\\DeleteItem.cshtml",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Views\\OrderItems\\DeleteItem.cshtml",
-              "ToolTip": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\OrderItems\\DeleteItem.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\OrderItems\\DeleteItem.cshtml",
               "RelativeToolTip": "CLDV_ICE_4\\Views\\OrderItems\\DeleteItem.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-12T12:43:42.755Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-12T12:43:42.755Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "AddOrder.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Order\\AddOrder.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Order\\AddOrder.cshtml",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Views\\Order\\AddOrder.cshtml",
-              "ToolTip": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Order\\AddOrder.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Order\\AddOrder.cshtml",
               "RelativeToolTip": "CLDV_ICE_4\\Views\\Order\\AddOrder.cshtml",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAcwBUAAAAjAAAAAAAAAA==",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAcwBwAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-10-12T12:44:21.12Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 15,
               "Title": "EditOrder.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Order\\EditOrder.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Order\\EditOrder.cshtml",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Views\\Order\\EditOrder.cshtml",
-              "ToolTip": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Order\\EditOrder.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Order\\EditOrder.cshtml",
               "RelativeToolTip": "CLDV_ICE_4\\Views\\Order\\EditOrder.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABmAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-12T12:44:59.426Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-12T12:44:59.426Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 20,
               "Title": "OrderDetails.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Order\\OrderDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Order\\OrderDetails.cshtml",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Views\\Order\\OrderDetails.cshtml",
-              "ToolTip": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Order\\OrderDetails.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Order\\OrderDetails.cshtml",
               "RelativeToolTip": "CLDV_ICE_4\\Views\\Order\\OrderDetails.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-12T12:45:29.043Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-12T12:45:29.043Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 21,
               "Title": "DeleteOrder.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Order\\DeleteOrder.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Order\\DeleteOrder.cshtml",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Views\\Order\\DeleteOrder.cshtml",
-              "ToolTip": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Order\\DeleteOrder.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Order\\DeleteOrder.cshtml",
               "RelativeToolTip": "CLDV_ICE_4\\Views\\Order\\DeleteOrder.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-12T12:46:02.924Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-12T12:46:02.924Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 22,
               "Title": "AddProduct.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Product\\AddProduct.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Product\\AddProduct.cshtml",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Views\\Product\\AddProduct.cshtml",
-              "ToolTip": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Product\\AddProduct.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Product\\AddProduct.cshtml",
               "RelativeToolTip": "CLDV_ICE_4\\Views\\Product\\AddProduct.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-12T12:46:31.463Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-12T12:46:31.463Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 23,
               "Title": "EditProduct.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Product\\EditProduct.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Product\\EditProduct.cshtml",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Views\\Product\\EditProduct.cshtml",
-              "ToolTip": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Product\\EditProduct.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Product\\EditProduct.cshtml",
               "RelativeToolTip": "CLDV_ICE_4\\Views\\Product\\EditProduct.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-12T12:47:02.685Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-12T12:47:02.685Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 24,
               "Title": "ProductDetails.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Product\\ProductDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Product\\ProductDetails.cshtml",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Views\\Product\\ProductDetails.cshtml",
-              "ToolTip": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Product\\ProductDetails.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Product\\ProductDetails.cshtml",
               "RelativeToolTip": "CLDV_ICE_4\\Views\\Product\\ProductDetails.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-12T12:47:33.176Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-12T12:47:33.176Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 25,
               "Title": "DeleteProduct.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Product\\DeleteProduct.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Product\\DeleteProduct.cshtml",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Views\\Product\\DeleteProduct.cshtml",
-              "ToolTip": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Product\\DeleteProduct.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Product\\DeleteProduct.cshtml",
               "RelativeToolTip": "CLDV_ICE_4\\Views\\Product\\DeleteProduct.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-12T12:48:00.991Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-12T12:48:00.991Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 30,
               "Title": "ProductController.cs",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Controllers\\ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Controllers\\ProductController.cs",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Controllers\\ProductController.cs",
-              "ToolTip": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Controllers\\ProductController.cs",
               "RelativeToolTip": "CLDV_ICE_4\\Controllers\\ProductController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-12T12:51:47.986Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-12T12:51:47.986Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 12,
               "Title": "CustomerController.cs",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Controllers\\CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Controllers\\CustomerController.cs",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Controllers\\CustomerController.cs",
-              "ToolTip": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Controllers\\CustomerController.cs",
               "RelativeToolTip": "CLDV_ICE_4\\Controllers\\CustomerController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAXAAAAAAAAAA==",
+              "ViewState": "AgIAADEAAAAAAAAAAAAkwAcAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-12T12:52:52.387Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-12T12:52:52.387Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "OrderController.cs",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Controllers\\OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Controllers\\OrderController.cs",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Controllers\\OrderController.cs",
-              "ToolTip": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Controllers\\OrderController.cs",
               "RelativeToolTip": "CLDV_ICE_4\\Controllers\\OrderController.cs",
-              "ViewState": "AgIAAEAAAAAAAAAAAAAcwDkAAABNAAAAAAAAAA==",
+              "ViewState": "AgIAADQAAAAAAAAAAAAMwD4AAABBAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-12T12:53:41.885Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 0,
               "Title": "OrderItemsController.cs",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Controllers\\OrderItemsController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Controllers\\OrderItemsController.cs",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Controllers\\OrderItemsController.cs",
-              "ToolTip": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Controllers\\OrderItemsController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Controllers\\OrderItemsController.cs",
               "RelativeToolTip": "CLDV_ICE_4\\Controllers\\OrderItemsController.cs",
-              "ViewState": "AgIAAGMAAAAAAAAAAAAwwGMAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAADwAAAAAAAAAAAAMwFMAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-12T12:54:23.051Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 28,
               "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Shared\\_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Shared\\_Layout.cshtml",
               "RelativeToolTip": "CLDV_ICE_4\\Views\\Shared\\_Layout.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAABZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-12T13:20:17.565Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-12T13:20:17.565Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 29,
               "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\appsettings.json",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\appsettings.json",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\appsettings.json",
-              "ToolTip": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\appsettings.json",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\appsettings.json",
               "RelativeToolTip": "CLDV_ICE_4\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAQAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-10-12T13:22:22.876Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-12T13:22:22.876Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 26,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Program.cs",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Program.cs",
-              "ToolTip": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Program.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Program.cs",
               "RelativeToolTip": "CLDV_ICE_4\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-12T13:22:39.634Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-12T13:22:39.634Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 6,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Customer\\Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Customer\\Index.cshtml",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Views\\Customer\\Index.cshtml",
-              "ToolTip": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Customer\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Customer\\Index.cshtml",
               "RelativeToolTip": "CLDV_ICE_4\\Views\\Customer\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAtAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-10-12T13:29:30.31Z",
               "EditorCaption": ""
@@ -537,37 +519,36 @@
               "$type": "Document",
               "DocumentIndex": 7,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Order\\Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Order\\Index.cshtml",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Views\\Order\\Index.cshtml",
-              "ToolTip": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Order\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Order\\Index.cshtml",
               "RelativeToolTip": "CLDV_ICE_4\\Views\\Order\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAqAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-10-12T13:30:45.381Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 9,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\OrderItems\\Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\OrderItems\\Index.cshtml",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Views\\OrderItems\\Index.cshtml",
-              "ToolTip": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\OrderItems\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\OrderItems\\Index.cshtml",
               "RelativeToolTip": "CLDV_ICE_4\\Views\\OrderItems\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAApAAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB0AAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-12T13:31:53.978Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-12T13:31:53.978Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 5,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Product\\Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Product\\Index.cshtml",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Views\\Product\\Index.cshtml",
-              "ToolTip": "C:\\Users\\user\\OneDrive - ADvTECH Ltd\\Desktop\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Product\\Index.cshtml",
               "RelativeToolTip": "CLDV_ICE_4\\Views\\Product\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAsAAAAAAAAAA==",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAB0AAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-10-12T13:32:27.725Z",
               "EditorCaption": ""
