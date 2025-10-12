@@ -71,7 +71,7 @@ namespace CLDV_ICE_4.Controllers
                 }
 
                 // Check if the product has enough quantity for the order
-                if (product.stock_quantity > order_Items.quantity)
+                if (product.stock_quantity >= order_Items.quantity)
                 {
                     // Reduce the quantity amount in the products table then update it
                     product.stock_quantity = product.stock_quantity - order_Items.quantity;

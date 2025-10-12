@@ -7,16 +7,28 @@
       "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\controllers\\orderitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\orderitems\\additem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\orderitems\\additem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\order\\addorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\order\\addorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\orderitems\\additem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\orderitems\\additem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\orderitems\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\orderitems\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\orderitems\\edititem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -27,20 +39,8 @@
       "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\models\\customers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\models\\customers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\views\\orderitems\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|solutionrelative:cldv_ice_4\\views\\orderitems\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5D64B6A4-1531-47CA-9A78-67FD0BF99A2D}|CLDV_ICE_4\\CLDV_ICE_4.csproj|c:\\users\\lab_services_student\\source\\repos\\cldv_ice_4\\cldvicetask4\\cldv_ice_4\\models\\order_items.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -198,7 +198,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "Customers.cs",
               "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Models\\Customers.cs",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Models\\Customers.cs",
@@ -206,8 +206,7 @@
               "RelativeToolTip": "CLDV_ICE_4\\Models\\Customers.cs",
               "ViewState": "AgIAAA0AAAAAAAAAAIA0wBUAAABAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-08T12:28:05.494Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-08T12:28:05.494Z"
             },
             {
               "$type": "Document",
@@ -271,20 +270,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "AddItem.cshtml",
               "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\OrderItems\\AddItem.cshtml",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Views\\OrderItems\\AddItem.cshtml",
               "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\OrderItems\\AddItem.cshtml",
               "RelativeToolTip": "CLDV_ICE_4\\Views\\OrderItems\\AddItem.cshtml",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABoAAAASAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-10-12T12:42:11.749Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 7,
               "Title": "EditItem.cshtml",
               "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\OrderItems\\EditItem.cshtml",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Views\\OrderItems\\EditItem.cshtml",
@@ -292,8 +291,7 @@
               "RelativeToolTip": "CLDV_ICE_4\\Views\\OrderItems\\EditItem.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-12T12:42:40.251Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-12T12:42:40.251Z"
             },
             {
               "$type": "Document",
@@ -327,7 +325,7 @@
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Views\\Order\\AddOrder.cshtml",
               "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Order\\AddOrder.cshtml",
               "RelativeToolTip": "CLDV_ICE_4\\Views\\Order\\AddOrder.cshtml",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAcwBwAAAASAAAAAAAAAA==",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAcwAsAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-10-12T12:44:21.12Z",
               "EditorCaption": ""
@@ -442,7 +440,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 6,
               "Title": "OrderController.cs",
               "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Controllers\\OrderController.cs",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Controllers\\OrderController.cs",
@@ -450,8 +448,7 @@
               "RelativeToolTip": "CLDV_ICE_4\\Controllers\\OrderController.cs",
               "ViewState": "AgIAADQAAAAAAAAAAAAMwD4AAABBAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-12T12:53:41.885Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-12T12:53:41.885Z"
             },
             {
               "$type": "Document",
@@ -461,7 +458,7 @@
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Controllers\\OrderItemsController.cs",
               "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Controllers\\OrderItemsController.cs",
               "RelativeToolTip": "CLDV_ICE_4\\Controllers\\OrderItemsController.cs",
-              "ViewState": "AgIAADwAAAAAAAAAAAAMwFMAAAARAAAAAAAAAA==",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAWwEkAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-12T12:54:23.051Z",
               "EditorCaption": ""
@@ -504,7 +501,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 3,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Customer\\Index.cshtml",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Views\\Customer\\Index.cshtml",
@@ -517,7 +514,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 5,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Order\\Index.cshtml",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Views\\Order\\Index.cshtml",
@@ -530,19 +527,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 4,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\OrderItems\\Index.cshtml",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Views\\OrderItems\\Index.cshtml",
               "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\OrderItems\\Index.cshtml",
               "RelativeToolTip": "CLDV_ICE_4\\Views\\OrderItems\\Index.cshtml",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB0AAAALAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-12T13:31:53.978Z"
+              "WhenOpened": "2025-10-12T13:31:53.978Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 8,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CLDV_ICE_4\\cldvicetask4\\CLDV_ICE_4\\Views\\Product\\Index.cshtml",
               "RelativeDocumentMoniker": "CLDV_ICE_4\\Views\\Product\\Index.cshtml",
@@ -550,8 +548,7 @@
               "RelativeToolTip": "CLDV_ICE_4\\Views\\Product\\Index.cshtml",
               "ViewState": "AgIAAAsAAAAAAAAAAAAAAB0AAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-12T13:32:27.725Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-12T13:32:27.725Z"
             }
           ]
         }
